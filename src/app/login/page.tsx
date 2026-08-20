@@ -101,12 +101,7 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div style={{ marginTop: '24px', textAlign: 'center', fontSize: '13px', color: 'var(--text-secondary)' }}>
-          <p>Sistem Katalog Apotek Hikmah</p>
-          <p style={{ marginTop: '8px', fontSize: '11px', color: 'var(--text-muted)' }}>
-            Admin: <strong>ezi</strong> (password: <strong>admin123</strong>)
-          </p>
-        </div>
+
       </div>
     </main>
   );
